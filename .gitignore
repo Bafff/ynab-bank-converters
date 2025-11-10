@@ -1,0 +1,134 @@
+# YNAB Converter - Git Ignore File
+# ===================================
+# This file prevents personal financial data from being committed to the repository
+
+# ===================================
+# Personal Financial Data
+# ===================================
+
+# Bank export files (CSV, TSV, TXT)
+*.csv
+*.tsv
+*.txt
+
+# Bank statement PDFs
+*.pdf
+
+# JSON files with transaction data
+refunded_originals.json
+refund_analysis.json
+transactions.json
+
+# YNAB output files
+*_ynab.csv
+*_ynab.tsv
+*ynab*.csv
+
+# Specific bank export patterns
+comprovativo*.csv
+comprovativo*.tsv
+comprovativo*.pdf
+account-statement*.csv
+Statement_*.csv
+Transactions.csv
+Curve_*.csv
+coverflex_*.txt
+coverflex_*.csv
+landlord_payments*.csv
+
+# ===================================
+# Keep Example Files (Exceptions)
+# ===================================
+# Allow example configuration and documentation
+!category_mapping.example.json
+!README*.md
+!EXAMPLE_*.csv
+
+# ===================================
+# Operating System Files
+# ===================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# macOS Thumbnails
+Thumbs.db
+
+# macOS directories
+.Spotlight-V100
+.Trashes
+
+# Windows
+Desktop.ini
+ehthumbs.db
+
+# Linux
+*~
+.directory
+
+# ===================================
+# Python
+# ===================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# ===================================
+# Backup and Temporary Files
+# ===================================
+
+# Backups
+*.bak
+*.backup
+*.old
+*.orig
+*_backup.*
+*_old.*
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ===================================
+# Data Directories
+# ===================================
+
+# Subdirectories with personal exports
+/Revolut/
+/Wirex/
+/Caixa/
+/Curve/
+/Coverflex/
+/exports/
+/data/
+/statements/
